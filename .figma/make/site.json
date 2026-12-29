@@ -1,0 +1,10 @@
+{
+  "description": "Manage Kbrito’s Bar with connected tools for orders, products, customers, credit, cash register operations, and financial reporting.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
